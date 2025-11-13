@@ -1,0 +1,2 @@
+Hello from example.txt file!
+This demonstrates blocking file read.

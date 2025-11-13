@@ -1,0 +1,2 @@
+Hello from example2.txt file!
+This demonstrates non-blocking file read.
